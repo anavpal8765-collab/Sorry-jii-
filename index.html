@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For You</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="container">
+
+  <!-- PAGE 1 -->
+  <div class="slide active letter">
+    <p>
+      Okay okay… ruk jao 😅<br><br>
+      Haan, main galat tha.<br>
+      Aur haan, uss time mera dimaag<br>
+      low battery mode pe tha 🔋🧠<br><br>
+      Talent hai mujhmein,<br>
+      bas galat jagah use ho gaya.
+    </p>
+  </div>
+
+  <!-- PAGE 2 -->
+  <div class="slide letter">
+    <p>
+      Zero attitude,<br>
+      thoda embarrassed,<br>
+      thoda hopeful.<br><br>
+      Behind all my bakwas,<br>
+      I always cared.<br><br>
+      Agar dobara choose karna ho,<br>
+      toh hamesha tum hi hoti.
+    </p>
+  </div>
+
+  <!-- BEAR SCENE -->
+  <div class="slide bear-slide">
+    <div class="bear">
+      <div class="ear left"></div>
+      <div class="ear right"></div>
+      <div class="face"></div>
+      <div class="heart">❤️</div>
+    </div>
+    <p class="bear-text">He brought this for you…</p>
+  </div>
+
+  <!-- VIDEO -->
+  <div class="slide video-slide">
+    <video id="mainVideo" src="video/proposal.mp4" playsinline></video>
+  </div>
+
+  <!-- PROPOSAL -->
+  <div class="slide final">
+    <h1>
+      Do you want<br><br>
+      from Ananya Kataria<br>
+      to<br>
+      Ananya Anav Pal?
+    </h1>
+
+    <div class="buttons">
+      <button onclick="accept()">Yes 😽</button>
+      <button onclick="accept()">Yes 💍</button>
+      <button onclick="accept()">Yes Forever ❤️</button>
+    </div>
+
+    <div id="endMsg" class="hidden">
+      <h2>You chose us 🤍</h2>
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
